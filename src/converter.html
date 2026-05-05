@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="page-converter">
+    <header class="header">
+      <div class="wrapper header__inner">
+        <h1 class="header__logo">
+          <a href="index.html" class="header__logo-link">Визовая Помощь</a>
+        </h1>
+        <nav class="header__nav">
+          <a href="index.html" class="header__nav-link">Главная</a>
+          <a href="visa.html" class="header__nav-link">Проверить требования</a>
+          <a href="converter.html" class="header__nav-link">Конвертер валют</a>
+          <a href="countries.html" class="header__nav-link">Страны</a>
+          <a href="contact.html" class="header__nav-link">Заявка</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <h2>Конвертер валют</h2>
+      <form id="conv-form" class="form">
+        <label class="form__field">
+          Сумма
+          <input
+            id="conv-amount"
+            type="number"
+            min="0"
+            step="0.01"
+            value="100"
+            class="form__control"
+          />
+        </label>
+        <label class="form__field">
+          Из (валюта)
+          <select id="conv-from" class="form__control"></select>
+        </label>
+        <label class="form__field">
+          В (валюта)
+          <select id="conv-to" class="form__control"></select>
+        </label>
+        <button type="submit" class="button">Конвертировать</button>
+      </form>
+
+      <div id="conv-result" class="result"></div>
+      <p class="text--muted">
+        Рассчитайте стоимость визового сбора в вашей валюте.
+      </p>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

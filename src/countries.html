@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Страны мира</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="page-countries">
+    <header class="header">
+      <div class="wrapper header__inner">
+        <h1 class="header__logo">
+          <a href="index.html" class="header__logo-link">Визовая Помощь</a>
+        </h1>
+        <nav class="header__nav">
+          <a href="index.html" class="header__nav-link">Главная</a>
+          <a href="visa.html" class="header__nav-link">Проверить требования</a>
+          <a href="converter.html" class="header__nav-link">Конвертер валют</a>
+          <a href="countries.html" class="header__nav-link">Страны</a>
+          <a href="contact.html" class="header__nav-link">Заявка</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <h2>Страны мира</h2>
+      <div class="search">
+        <input
+          id="country-search"
+          placeholder="Поиск страны по названию"
+          class="search__input"
+        />
+      </div>
+      <div id="countries-list" class="gallery"></div>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

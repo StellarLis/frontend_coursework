@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Заявка на помощь</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="page-contact">
+    <header class="header">
+      <div class="wrapper header__inner">
+        <h1 class="header__logo">
+          <a href="index.html" class="header__logo-link">Визовая Помощь</a>
+        </h1>
+        <nav class="header__nav">
+          <a href="index.html" class="header__nav-link">Главная</a>
+          <a href="visa.html" class="header__nav-link">Проверить требования</a>
+          <a href="converter.html" class="header__nav-link">Конвертер валют</a>
+          <a href="countries.html" class="header__nav-link">Страны</a>
+          <a href="contact.html" class="header__nav-link">Заявка</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <h2>Заявка на помощь</h2>
+      <form id="contact-form" class="form">
+        <label class="form__field">
+          Имя
+          <input id="c-name" type="text" required class="form__control" />
+        </label>
+        <label class="form__field">
+          Email
+          <input id="c-email" type="email" required class="form__control" />
+        </label>
+        <label class="form__field">
+          Телефон
+          <input id="c-phone" type="tel" required class="form__control" />
+        </label>
+        <label class="form__field">
+          Страна назначения
+          <select id="c-dest" class="form__control"></select>
+        </label>
+        <label class="form__field">
+          Тип визы
+          <select id="c-type" class="form__control">
+            <option value="tourist">Туристическая</option>
+            <option value="business">Деловая</option>
+            <option value="study">Учебная</option>
+          </select>
+        </label>
+        <label class="form__field">
+          Сообщение
+          <textarea id="c-msg" rows="4" class="form__control"></textarea>
+        </label>
+        <button type="submit" class="button">Отправить заявку</button>
+      </form>
+      <div id="c-feedback" class="result"></div>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
