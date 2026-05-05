@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Проверить визовые требования</title>
+    <script type="module" crossorigin src="../assets/main-Bj0n7iIr.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/main-BuSh32w8.css">
+  </head>
+  <body id="page-visa">
+    <header class="header">
+      <div class="wrapper header__inner">
+        <h1 class="header__logo">
+          <a href="index.html" class="header__logo-link">Визовая Помощь</a>
+        </h1>
+        <nav class="header__nav">
+          <a href="index.html" class="header__nav-link">Главная</a>
+          <a href="visa.html" class="header__nav-link">Проверить требования</a>
+          <a href="converter.html" class="header__nav-link">Конвертер валют</a>
+          <a href="countries.html" class="header__nav-link">Страны</a>
+          <a href="contact.html" class="header__nav-link">Заявка</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrapper">
+      <h2>Проверить визовые требования</h2>
+      <form id="visa-form" class="form">
+        <label class="form__field">
+          Страна отправления
+          <select id="origin-select" class="form__control"></select>
+        </label>
+        <label class="form__field">
+          Страна назначения
+          <select id="dest-select" class="form__control"></select>
+        </label>
+        <button type="submit" class="button">Проверить</button>
+      </form>
+
+      <div id="visa-result" class="result"></div>
+    </main>
+
+  </body>
+</html>
